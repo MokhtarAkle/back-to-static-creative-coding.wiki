@@ -38,4 +38,5 @@ Verder wilde ik de audio niet client side toe voegen om af te spelen dus heb ik 
 ![image](https://github.com/MokhtarAkle/back-to-static-creative-coding/assets/45001009/779880a6-6b21-4378-b3b3-c7d37b71efab)
 ![image](https://github.com/MokhtarAkle/back-to-static-creative-coding/assets/45001009/198530de-a91d-4fbc-a94e-36eb2fc417d8)
 
+![image](https://github.com/MokhtarAkle/back-to-static-creative-coding/assets/45001009/6c116756-a01f-40d3-a60d-1482ff4ee530)
 
